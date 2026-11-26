@@ -17,6 +17,9 @@ def show_items(items):
         print("Список порожній.")
     for index, item in enumerate(items, start=1):
         print(f"{index}. {item}")
+
+def count_items(items):
+    print(f"Загальна кількість елементів у списку: {len(items)}")
         
 def clear_list(items):
     items.clear()
