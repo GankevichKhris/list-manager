@@ -17,7 +17,10 @@ def show_items(items):
         print("Список порожній.")
     for index, item in enumerate(items, start=1):
         print(f"{index}. {item}")
-
+        
+def clear_list(items):
+    items.clear()
+    print("\nСписок повністю очищено.")
 
 if __name__ == "__main__":
     my_list = []
@@ -26,4 +29,6 @@ if __name__ == "__main__":
     add_item(my_list, "Зробити перший push")
     show_items(my_list)
     remove_item(my_list, "Створити репозиторій на GitHub")
+    show_items(my_list)
+    clear_list(my_list)
     show_items(my_list)
